@@ -1,29 +1,76 @@
-diff --git a/README.md b/README.md
-index e4e5d5ac4db6d05fff410d6d82694e406b1d2c61..986535473ced39d695630c8f7973e9dc27a6fc44 100644
---- a/README.md
-+++ b/README.md
-@@ -1 +1,23 @@
--"# agenteIASD"  
-+# agenteIASD
-+
-+## Sobre o projeto
-+
-+Este projeto foi criado para automatizar a vida do projetista no **SolidWorks** por meio de **macros**.
-+
-+O foco principal é facilitar a criação de desenhos técnicos com **inserção automática de cotas**, reduzindo trabalho manual, aumentando a produtividade e ajudando a padronizar o processo de detalhamento.
-+
-+## Objetivo
-+
-+Automatizar tarefas repetitivas dentro do SolidWorks, especialmente:
-+
-+- inserção automática de cotas em desenhos;
-+- agilização da documentação técnica;
-+- redução de erros em operações manuais;
-+- melhoria do fluxo de trabalho do projetista.
-+
-+## Benefícios esperados
-+
-+- mais rapidez na criação de desenhos;
-+- maior consistência nas cotas e no detalhamento;
-+- menos tempo gasto com tarefas repetitivas;
-+- apoio à produtividade no ambiente de projeto.
+# 🤖 Agente IA para SolidWorks
+
+<p align="center">
+  <img src="https://img.shields.io/badge/status-em%20desenvolvimento-yellow" />
+  <img src="https://img.shields.io/badge/python-3.x-blue" />
+  <img src="https://img.shields.io/badge/SolidWorks-API-red" />
+  <img src="https://img.shields.io/badge/automação-engenharia-green" />
+</p>
+
+---
+
+## 📌 Sobre o Projeto
+
+Este projeto tem como objetivo desenvolver um **Agente de Inteligência Artificial integrado ao SolidWorks**, capaz de automatizar tarefas repetitivas, gerar drawings automaticamente e aplicar cotagem inteligente com base na geometria da peça.
+
+A proposta é **reduzir tempo de engenharia**, padronizar processos e aumentar a produtividade.
+
+---
+
+## 🚀 Funcionalidades
+
+### 📐 Geração Automática de Drawing
+- Criação automática de desenhos técnicos
+- Inserção de vistas padrão (frontal, lateral, isométrica)
+- Ajuste automático de escala
+
+### 📏 Cotagem Inteligente
+- Inserção automática de cotas
+- Identificação de furos, cortes e features relevantes
+- Padronização conforme regras da empresa
+
+### 🧠 Análise de Geometria
+- Classificação da peça (estrutural, usinada, chapa)
+- Detecção de padrões e repetições
+- Decisão automática de fluxo
+
+### 🔘 Botão Inteligente no SolidWorks
+- Execução com um clique
+- Decide automaticamente:
+  - Gerar drawing
+  - Cotar ou não cotar
+
+### 🐍 Integração com Python
+- Execução de scripts externos
+- Comunicação entre VBA (macro) e Python
+- Base para expansão com IA/ML
+
+### 🏗️ Foco em Estruturas Metálicas
+- Otimizado para barras estruturais
+- Identificação de peças simples (sem furação)
+- Tratamento diferenciado para cada caso
+
+---
+
+## 🖥️ Demonstração (exemplo)
+
+<p align="center">
+  <img src="https://via.placeholder.com/800x400.png?text=Preview+do+Agente+IA" />
+</p>
+
+---
+
+## 🏗️ Arquitetura do Sistema
+
+```text
+[ SolidWorks ]
+      ↓
+[ Macro VBA (Botão) ]
+      ↓
+[ Script Python (agente.py) ]
+      ↓
+[ Análise da Peça ]
+      ↓
+[ Decisão Inteligente ]
+      ↓
+[ Geração de Drawing / Cotagem ]
